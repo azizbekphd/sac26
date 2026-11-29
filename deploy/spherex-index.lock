@@ -1,9 +1,9 @@
 {
-  "tag": "spherex-index-v1-45034069958-1",
-  "sha256": "7e2a6b2fbe2d67cc7c47ad0beca98fbf8221f99c6fbf6a488b2d9a2db671255a",
-  "builtAt": "2026-11-22T14:45:37+00:00",
+  "tag": "spherex-index-v1-46279595592-1",
+  "sha256": "15c92ef3ea7114ba6d68c0b39864ff58bd605afe121212780d23be9e01c7529f",
+  "builtAt": "2026-11-29T15:44:25+00:00",
   "counts": {
     "dr1": 1179406,
-    "qr3": 470514
+    "qr3": 492234
   }
 }
